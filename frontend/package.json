@@ -1,0 +1,1 @@
+{ "scripts": { "dev": "npx serve .", "build": "echo Static frontend ready" }, "devDependencies": {} }

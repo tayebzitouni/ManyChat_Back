@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="DTOS\PostDtos\**" />
+    <Compile Remove="Validations\KeywordReplyValidator\**" />
+    <EmbeddedResource Remove="DTOS\PostDtos\**" />
+    <EmbeddedResource Remove="Validations\KeywordReplyValidator\**" />
+    <None Remove="DTOS\PostDtos\**" />
+    <None Remove="Validations\KeywordReplyValidator\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ManyChat_back.Core\ManyChat_back.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.1" />
+    <PackageReference Include="MediatR" Version="13.0.0" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="11.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Facebook" Version="9.0.10" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+</Project>

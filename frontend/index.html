@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ManyChat Back Console</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Messaging automation backend</p>
+        <h1>ManyChat Back</h1>
+        <p class="lead">A focused frontend for presenting subscribers, Facebook pages, keyword replies, broadcasts, plans, messages, discounts, and SignalR-backed communication flows.</p>
+        <div class="actions">
+          <a href="https://github.com/AbdullahAliSapry/ManyChat_Back" target="_blank" rel="noreferrer">GitHub</a>
+          <button id="check">Check API</button>
+        </div>
+      </section>
+      <section class="panel">
+        <label for="apiBase">API base URL</label>
+        <div class="api-row">
+          <input id="apiBase" value="https://localhost:7002" />
+          <span id="status">Idle</span>
+        </div>
+        <div class="timeline">
+          <article><strong>1. Connect pages</strong><span>Register Facebook pages and public page data.</span></article>
+          <article><strong>2. Build replies</strong><span>Create keywords, messages and subscriber segments.</span></article>
+          <article><strong>3. Broadcast</strong><span>Schedule campaigns and publish message flows.</span></article>
+          <article><strong>4. Measure</strong><span>Track rates, discounts, contact requests and plans.</span></article>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
